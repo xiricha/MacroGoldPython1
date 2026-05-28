@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carteira Investing</title>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">MG</div>
+      <div>
+        <strong>Macro Gold Monitor</strong>
+        <div class="muted">Painel base de cotações</div>
+      </div>
+    </div>
+    <nav class="topnav">
+      <a href="/">Painel base</a>
+      <a href="/macro">Painel macro</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <div>
+        <p class="eyebrow">Monitoramento em tempo real</p>
+        <h1>Minha carteira</h1>
+        <p class="muted">Tabela simples com feed em tempo real dos ativos capturados na carteira autenticada.</p>
+      </div>
+      <div class="status-chip" id="status">Conectando...</div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Cotações</h2>
+        <a class="btn-link" href="/macro">Abrir painel macro</a>
+      </div>
+      <div class="table-wrap">
+        <table id="quotes-table">
+          <thead>
+            <tr>
+              <th>Ativo</th>
+              <th>Último</th>
+              <th>Variação</th>
+              <th>Direção</th>
+              <th>Hora</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

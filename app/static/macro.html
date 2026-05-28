@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macro Gold Monitor</title>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">MG</div>
+      <div>
+        <strong>Macro Gold Monitor</strong>
+        <div class="muted">Painel institucional para XAUUSD</div>
+      </div>
+    </div>
+    <nav class="topnav">
+      <a href="/">Painel base</a>
+      <a href="/macro">Painel macro</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema">◐</button>
+    </nav>
+  </header>
+
+  <main class="dashboard">
+    <section class="score-grid macro-top-grid">
+      <article class="score-card">
+        <span class="eyebrow">Macro Strength Score</span>
+        <div class="gauge-value" id="macro-score">50</div>
+        <div class="muted" id="macro-regime">neutro</div>
+      </article>
+
+      <article class="metric-card semaphore-card">
+        <span class="eyebrow">Semáforo macro</span>
+        <div class="traffic traffic-top">
+          <div class="traffic-light" id="light-sell"></div>
+          <div class="traffic-light" id="light-neutral"></div>
+          <div class="traffic-light" id="light-buy"></div>
+        </div>
+        <p class="muted">Leitura visual do regime.</p>
+      </article>
+
+      <article class="metric-card update-card">
+        <span class="eyebrow">Atualização</span>
+        <h2 id="updated-at">--</h2>
+        <p class="muted" id="feed-status">Conectando...</p>
+      </article>
+    </section>
+
+    <section class="panel alerts-panel-inline">
+      <div class="panel-header">
+        <h2>Alertas inteligentes</h2>
+        <button class="notify-btn" id="enable-notifications" type="button">Ativar notificações</button>
+      </div>
+      <div id="alerts-list" class="alerts-inline-list"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Mapa de ativos</h2>
+      </div>
+      <div class="table-wrap">
+        <table id="macro-table">
+          <thead>
+            <tr>
+              <th>Ativo</th>
+              <th>Preço</th>
+              <th>Var%</th>
+              <th>Força</th>
+              <th>Volatilidade</th>
+              <th>Correlação XAU</th>
+              <th>Tend. C/M/L</th>
+              <th>Classificação</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/macro.js"></script>
+</body>
+</html>
